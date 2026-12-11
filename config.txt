@@ -1,2 +1,2 @@
 title=Demo
-color=green
+color=orange
