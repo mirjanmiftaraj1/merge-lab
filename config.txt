@@ -1,2 +1,3 @@
 title=Demo
 color=orange
+type=New
